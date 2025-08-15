@@ -1,0 +1,15 @@
+{
+  "deploy": {
+    "numReplicas": 1,
+    "restartPolicyType": "ON_FAILURE",
+    "sleepApplication": false
+  },
+  "build": {
+    "buildCommand": "docker build -t local-events-finder .",
+    "watchPatterns": [
+      "server/**/*",
+      "client/**/*",
+      "Dockerfile"
+    ]
+  }
+}
